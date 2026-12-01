@@ -1,0 +1,164 @@
+
+/* Basic Settings */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Dark Theme - Default */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #7c4464, #de7d64);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    transition: 0.4s;
+}
+
+/* Main Container */
+.container {
+    width: 100%;
+    max-width: 400px;
+}
+
+/* Theme Buttons */
+.theme-toggle {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.theme-toggle button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 25px;
+    background: #2d3441;
+    color: white;
+    cursor: pointer;
+}
+
+/* Profile Card */
+.card {
+    background: #2d3441;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+    border-radius: 22px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+    transition: 0.4s;
+}
+
+/* Profile Image */
+.avatar {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #e7a18f;
+    margin-bottom: 18px;
+}
+
+.card h1 {
+    font-size: 25px;
+    margin-bottom: 8px;
+}
+
+.card h3 {
+    color: #e7a18f;
+    margin-bottom: 18px;
+}
+
+.bio {
+    color: #c4cbd5;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+/* Skills */
+.skills {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 22px;
+}
+
+.skills span {
+    background: #414b5d;
+    padding: 8px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+}
+
+/* Contact Button */
+.contact-btn {
+    display: inline-block;
+    text-decoration: none;
+    background: #e58d9e;
+    color: #222;
+    padding: 12px 25px;
+    border-radius: 25px;
+    font-weight: bold;
+    margin-bottom: 22px;
+}
+
+/* Social Links */
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+}
+
+.social-links img {
+    width: 25px;
+    height: 25px;
+}
+
+/* Light Theme */
+body.light-mode {
+    background: linear-gradient(135deg, #fce4ec, #ffd180);
+}
+
+body.light-mode .card {
+    background: #ffffff;
+    color: #263238;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+body.light-mode .bio {
+    color: #666666;
+}
+
+body.light-mode .card h3 {
+    color: #b45a85;
+}
+
+body.light-mode .skills span {
+    background: #f3e5f5;
+    color: #333333;
+}
+
+body.light-mode .contact-btn {
+    background: #d8b4fe;
+    color: #25203a;
+}
+
+body.light-mode .theme-toggle button {
+    background: #ffffff;
+    color: #333333;
+}
+
+/* Mobile Responsive */
+@media (max-width: 480px) {
+    .card {
+        padding: 25px 15px;
+    }
+
+    .card h1 {
+        font-size: 22px;
+    }
+}
