@@ -161,4 +161,10 @@ body.light-mode .theme-toggle button {
     .card h1 {
         font-size: 22px;
     }
+
+/* Make social icons visible in Light Mode */
+body.light .social-links img {
+    filter: brightness(0);
+}
+
 }
