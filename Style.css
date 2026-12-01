@@ -152,6 +152,7 @@ body.light-mode .theme-toggle button {
     color: #333333;
 }
 
+
 /* Mobile Responsive */
 @media (max-width: 480px) {
     .card {
@@ -161,10 +162,12 @@ body.light-mode .theme-toggle button {
     .card h1 {
         font-size: 22px;
     }
+}
 
 /* Make social icons visible in Light Mode */
-body.light .social-links img {
+body.light-mode .social-links img {
     filter: brightness(0);
 }
+
 
 }
